@@ -89,7 +89,8 @@ func NewAssignmentsView(caller router.Caller) Component {
 	}
 }
 
-func (v *AssignmentsView) Init(_ Ctx) {
+// Activate reloads people, roles and assignments each time the screen opens (never in Init, before sign-in).
+func (v *AssignmentsView) Activate() {
 	v.reload()
 }
 

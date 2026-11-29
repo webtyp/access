@@ -451,7 +451,7 @@ func (m *Module) MountOperations(reg crud.Registry) {
 		NewList: func() model.ModelSlice { return &RoleRecordList{} },
 		Store: m.StoreRoleRecord(),
 		Rules: RoleRecordModel.Rules,
-		MFA: RoleRecordModel.MFA,
+		MFA: m.mfa(RoleRecordModel.MFA),
 		Create: func(a crud.CurrentUser, tx crud.Tx, rec model.Model) (crud.RuleAnswer, error) {
 			return rec.(*RoleRecord).Create(a, tx, m)
 		},
@@ -467,7 +467,7 @@ func (m *Module) MountOperations(reg crud.Registry) {
 		NewList: func() model.ModelSlice { return &AssignmentList{} },
 		Store: m.StoreAssignment(),
 		Rules: AssignmentModel.Rules,
-		MFA: AssignmentModel.MFA,
+		MFA: m.mfa(AssignmentModel.MFA),
 		Create: func(a crud.CurrentUser, tx crud.Tx, rec model.Model) (crud.RuleAnswer, error) {
 			return rec.(*Assignment).Create(a, tx, m)
 		},
@@ -480,13 +480,13 @@ func (m *Module) MountOperations(reg crud.Registry) {
 		NewList: func() model.ModelSlice { return &PersonList{} },
 		Store: m.StorePerson(),
 		Rules: PersonModel.Rules,
-		MFA: PersonModel.MFA,
+		MFA: m.mfa(PersonModel.MFA),
 	})
 	reg.AddStoredEntity(crud.StoredEntity{
 		Model: &AuditEntry{},
 		NewList: func() model.ModelSlice { return &AuditEntryList{} },
 		Store: m.StoreAuditEntry(),
 		Rules: AuditEntryModel.Rules,
-		MFA: AuditEntryModel.MFA,
+		MFA: m.mfa(AuditEntryModel.MFA),
 	})
 }
