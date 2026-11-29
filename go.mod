@@ -48,7 +48,7 @@ require (
 	webtyp.com/json v0.5.40 // indirect
 	webtyp.com/keyring v0.2.9 // indirect
 	webtyp.com/msgtype v0.1.2 // indirect
-	webtyp.com/palette v0.0.2
+	webtyp.com/palette v0.0.6
 	webtyp.com/rpc v0.2.21 // indirect
 	webtyp.com/securityevent v0.0.2 // indirect
 	webtyp.com/user v0.3.14 // indirect
