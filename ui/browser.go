@@ -15,7 +15,7 @@ func Screens(caller router.Caller) []view.Screen {
 			{ID: RolesID, Label: LabelRoles, Icon: string(IconRoles), Permission: "access_role",
 				Presenter: rolesView(caller, view.WithDescription(descRoles))},
 			{ID: AssignmentsID, Label: LabelAssignments, Icon: string(IconAssignments), Permission: "access_assignment",
-				Main: NewAssignmentsView(caller), Help: descAssignments},
+				PrimaryCard: NewAssignmentsView(caller), Help: descAssignments},
 			{ID: AuditID, Label: LabelAudit, Icon: string(IconAudit), Permission: "access_audit",
 				Presenter: auditView(caller, view.WithDescription(descAudit))},
 		},
