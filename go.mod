@@ -3,7 +3,7 @@ module webtyp.com/access
 go 1.26.8
 
 require (
-	webtyp.com/auth v0.0.131
+	webtyp.com/auth v0.0.137
 	webtyp.com/crud v0.0.20
 	webtyp.com/ddl v0.0.59
 	webtyp.com/dom v0.13.34
@@ -31,7 +31,7 @@ require (
 	webtyp.com/calendar v0.1.0 // indirect
 	webtyp.com/components v0.8.81 // indirect
 	webtyp.com/country v0.0.2 // indirect
-	webtyp.com/crypto v0.0.30 // indirect
+	webtyp.com/crypto v0.0.33 // indirect
 	webtyp.com/css v0.4.31
 	webtyp.com/dbus v0.1.1 // indirect
 	webtyp.com/definitioncheck v0.0.3 // indirect
