@@ -4,7 +4,7 @@ go 1.26.8
 
 require (
 	webtyp.com/auth v0.0.140
-	webtyp.com/crud v0.0.20
+	webtyp.com/crud v0.0.21
 	webtyp.com/ddl v0.0.59
 	webtyp.com/dom v0.13.34
 	webtyp.com/events v0.1.15
