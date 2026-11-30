@@ -15,7 +15,7 @@ require (
 	webtyp.com/model v0.2.27
 	webtyp.com/orm v0.12.42
 	webtyp.com/rbac v0.0.52
-	webtyp.com/router v0.5.10
+	webtyp.com/router v0.5.11
 	webtyp.com/storage v0.2.8
 	webtyp.com/svg v0.3.43
 	webtyp.com/time v0.6.7
