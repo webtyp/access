@@ -32,7 +32,7 @@ require (
 	webtyp.com/components v0.8.84 // indirect
 	webtyp.com/country v0.0.2 // indirect
 	webtyp.com/crypto v0.0.33 // indirect
-	webtyp.com/css v0.4.36
+	webtyp.com/css v0.4.37
 	webtyp.com/dbus v0.1.1 // indirect
 	webtyp.com/definitioncheck v0.0.3 // indirect
 	webtyp.com/env v0.1.3 // indirect
