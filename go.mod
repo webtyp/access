@@ -11,7 +11,7 @@ require (
 	webtyp.com/fmt v1.0.5
 	webtyp.com/input v0.2.7
 	webtyp.com/lang v0.1.22
-	webtyp.com/layout v0.3.144
+	webtyp.com/layout v0.3.147
 	webtyp.com/model v0.2.27
 	webtyp.com/orm v0.12.45
 	webtyp.com/rbac v0.0.58
