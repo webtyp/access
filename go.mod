@@ -11,25 +11,28 @@ require (
 	webtyp.com/fmt v1.0.5
 	webtyp.com/input v0.2.7
 	webtyp.com/lang v0.1.24
-	webtyp.com/layout v0.3.147
-	webtyp.com/model v0.2.27
-	webtyp.com/orm v0.12.45
+	webtyp.com/layout v0.3.149
+	webtyp.com/model v0.2.29
+	webtyp.com/orm v0.12.46
 	webtyp.com/rbac v0.0.58
-	webtyp.com/router v0.5.11
+	webtyp.com/router v0.5.14
 	webtyp.com/storage v0.2.8
 	webtyp.com/svg v0.3.43
 	webtyp.com/time v0.6.7
 	webtyp.com/unixid v0.3.1
-	webtyp.com/view v0.6.99
+	webtyp.com/view v0.6.101
 )
 
-require webtyp.com/color v0.1.6 // indirect
+require (
+	webtyp.com/color v0.1.6 // indirect
+	webtyp.com/preferences v0.0.2 // indirect
+)
 
 require (
 	webtyp.com/await v0.1.2 // indirect
 	webtyp.com/base64 v0.0.6 // indirect
 	webtyp.com/calendar v0.1.0 // indirect
-	webtyp.com/components v0.8.84 // indirect
+	webtyp.com/components v0.8.85 // indirect
 	webtyp.com/country v0.0.2 // indirect
 	webtyp.com/crypto v0.0.33 // indirect
 	webtyp.com/css v0.4.37
