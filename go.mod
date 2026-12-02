@@ -8,7 +8,7 @@ require (
 	webtyp.com/ddl v0.0.59
 	webtyp.com/dom v0.13.34
 	webtyp.com/events v0.1.15
-	webtyp.com/fmt v1.0.4
+	webtyp.com/fmt v1.0.5
 	webtyp.com/input v0.2.7
 	webtyp.com/lang v0.1.22
 	webtyp.com/layout v0.3.144
@@ -29,10 +29,10 @@ require (
 	webtyp.com/await v0.1.2 // indirect
 	webtyp.com/base64 v0.0.6 // indirect
 	webtyp.com/calendar v0.1.0 // indirect
-	webtyp.com/components v0.8.81 // indirect
+	webtyp.com/components v0.8.83 // indirect
 	webtyp.com/country v0.0.2 // indirect
 	webtyp.com/crypto v0.0.33 // indirect
-	webtyp.com/css v0.4.35
+	webtyp.com/css v0.4.36
 	webtyp.com/dbus v0.1.1 // indirect
 	webtyp.com/definitioncheck v0.0.3 // indirect
 	webtyp.com/env v0.1.3 // indirect
