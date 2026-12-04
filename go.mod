@@ -25,6 +25,7 @@ require (
 
 require (
 	webtyp.com/color v0.1.6 // indirect
+	webtyp.com/files v0.0.4 // indirect
 	webtyp.com/preferences v0.0.2 // indirect
 )
 
@@ -41,7 +42,7 @@ require (
 	webtyp.com/env v0.1.3 // indirect
 	webtyp.com/erd v0.0.14 // indirect
 	webtyp.com/escape v0.1.0 // indirect
-	webtyp.com/fetch v0.1.33 // indirect
+	webtyp.com/fetch v0.1.34 // indirect
 	webtyp.com/filepath v0.1.3 // indirect
 	webtyp.com/filetype v0.1.1 // indirect
 	webtyp.com/font v0.0.5 // indirect
