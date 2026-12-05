@@ -4,70 +4,70 @@ package ui
 
 import (
 	"webtyp.com/css"
-	"webtyp.com/widget/style"
+	"webtyp.com/widgetstyle"
 )
 
 // RenderCSS styles the multi-role assignments screen using the widget style DSL.
 func (v *AssignmentsView) RenderCSS() *css.Stylesheet {
-	return style.For(v).
+	return widgetstyle.For(v).
 		Root(
-			style.Stack(style.Space4),
-			style.Pad(style.Space4),
-			style.KeepSize(),
+			widgetstyle.Stack(widgetstyle.Space4),
+			widgetstyle.Pad(widgetstyle.Space4),
+			widgetstyle.KeepSize(),
 		).
 		Part(PartAssignHeader,
-			style.Stack(style.Space3),
+			widgetstyle.Stack(widgetstyle.Space3),
 		).
 		Part(PartAssignInvite,
-			style.Row(style.Space2),
-			style.CenterContent(),
+			widgetstyle.Row(widgetstyle.Space2),
+			widgetstyle.CenterContent(),
 		).
 		Part(PartAssignList,
-			style.Stack(style.Space3),
+			widgetstyle.Stack(widgetstyle.Space3),
 		).
 		Part(PartAssignCard,
-			style.Stack(style.Space2),
-			style.As(style.Page),
-			style.Pad(style.Space3),
-			style.Round(style.RadiusMd),
+			widgetstyle.Stack(widgetstyle.Space2),
+			widgetstyle.As(widgetstyle.Page),
+			widgetstyle.Pad(widgetstyle.Space3),
+			widgetstyle.Round(widgetstyle.RadiusMd),
 		).
 		Part(PartAssignPerson,
-			style.Row(style.Space2),
-			style.CenterContent(),
+			widgetstyle.Row(widgetstyle.Space2),
+			widgetstyle.CenterContent(),
 		).
 		Part(PartAssignEmail,
-			style.FontSize(style.TextSm),
+			widgetstyle.FontSize(widgetstyle.TextSm),
 		).
 		Part(PartAssignChips,
-			style.Row(style.Space2),
+			widgetstyle.Row(widgetstyle.Space2),
 		).
 		Part(PartAssignChip,
-			style.As(style.Panel),
-			style.Round(style.RadiusFull),
-			style.PadInline(style.Space2),
-			style.FontSize(style.TextXs),
-			style.FontWeight(style.WeightMedium),
+			widgetstyle.As(widgetstyle.Panel),
+			widgetstyle.Round(widgetstyle.RadiusFull),
+			widgetstyle.PadInline(widgetstyle.Space2),
+			widgetstyle.FontSize(widgetstyle.TextXs),
+			widgetstyle.FontWeight(widgetstyle.WeightMedium),
 		).
 		Part(PartAssignToggle,
-			style.As(style.Panel),
-			style.Round(style.RadiusFull),
-			style.PadInline(style.Space3),
-			style.FontSize(style.TextSm),
+			widgetstyle.As(widgetstyle.Panel),
+			widgetstyle.Round(widgetstyle.RadiusFull),
+			widgetstyle.PadInline(widgetstyle.Space3),
+			widgetstyle.FontSize(widgetstyle.TextSm),
 		).
 		Part(PartAssignInput,
-			style.As(style.Field),
-			style.Round(style.RadiusMd),
-			style.PadInline(style.Space3),
-			style.ControlBox(),
+			widgetstyle.As(widgetstyle.Field),
+			widgetstyle.Round(widgetstyle.RadiusMd),
+			widgetstyle.PadInline(widgetstyle.Space3),
+			widgetstyle.ControlBox(),
 		).
 		Part(PartAssignBtn,
-			style.Button(style.Primary),
+			widgetstyle.Button(widgetstyle.Primary),
 		).
 		Part(PartAssignError,
-			style.As(style.DangerWash),
-			style.Pad(style.Space2),
-			style.Round(style.RadiusSm),
-			style.FontSize(style.TextSm),
+			widgetstyle.As(widgetstyle.DangerWash),
+			widgetstyle.Pad(widgetstyle.Space2),
+			widgetstyle.Round(widgetstyle.RadiusSm),
+			widgetstyle.FontSize(widgetstyle.TextSm),
 		).
 		Stylesheet()
 }
