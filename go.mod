@@ -23,7 +23,7 @@ require (
 	webtyp.com/svg v0.3.45
 	webtyp.com/time v0.6.8
 	webtyp.com/unixid v0.3.1
-	webtyp.com/view v0.6.106
+	webtyp.com/view v0.6.107
 	webtyp.com/widget v0.6.59
 	webtyp.com/widgetstyle v0.0.2
 )
