@@ -40,7 +40,7 @@ require (
 	webtyp.com/dbus v0.1.1 // indirect
 	webtyp.com/definitioncheck v0.0.10 // indirect
 	webtyp.com/env v0.1.5 // indirect
-	webtyp.com/erd v0.0.60 // indirect
+	webtyp.com/erd v0.0.65 // indirect
 	webtyp.com/escape v0.1.0 // indirect
 	webtyp.com/fetch v0.1.34 // indirect
 	webtyp.com/filepath v0.1.3 // indirect
