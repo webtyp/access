@@ -8,7 +8,7 @@ require (
 	webtyp.com/css v0.4.38
 	webtyp.com/ddl v0.0.62
 	webtyp.com/dom v0.13.35
-	webtyp.com/events v0.1.15
+	webtyp.com/events v0.1.17
 	webtyp.com/fmt v1.0.5
 	webtyp.com/html v0.0.36
 	webtyp.com/input v0.2.9
