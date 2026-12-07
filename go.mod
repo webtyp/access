@@ -53,7 +53,7 @@ require (
 	webtyp.com/keyring v0.2.9 // indirect
 	webtyp.com/msgtype v0.1.2 // indirect
 	webtyp.com/preferences v0.0.2 // indirect
-	webtyp.com/rpc v0.2.32 // indirect
+	webtyp.com/rpc v0.2.39 // indirect
 	webtyp.com/securityevent v0.0.2 // indirect
 	webtyp.com/user v0.3.14 // indirect
 	webtyp.com/webauthn v0.1.16 // indirect
