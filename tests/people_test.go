@@ -198,3 +198,10 @@ func TestEnsureRoleFor_Errors(t *testing.T) {
 		t.Errorf("Expected ErrNoRoleCode, got %v", err)
 	}
 }
+
+// The people screen asks for the permission of access_person, the resource of its model.
+func TestPeople_ResourceIsPerson(t *testing.T) {
+	if got := model.ResourceOf(&access.PersonModel); got != "access_person" {
+		t.Fatalf("resource = %q, want access_person", got)
+	}
+}

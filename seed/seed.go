@@ -6,7 +6,7 @@ import (
 
 // Load provisions initial demonstration roles and an assignment.
 func Load(m *access.Module) error {
-	actorID := "seed-system"
+	actorID := demoActor
 
 	if err := m.SaveRole(actorID, access.RoleRecord{
 		Code:        "admin",
