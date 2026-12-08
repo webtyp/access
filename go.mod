@@ -24,7 +24,7 @@ require (
 	webtyp.com/unixid v0.3.1
 	webtyp.com/view v0.6.118
 	webtyp.com/widget v0.6.60
-	webtyp.com/widgetstyle v0.0.2
+	webtyp.com/widgetstyle v0.0.4
 )
 
 require (
