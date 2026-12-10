@@ -11,7 +11,7 @@ require (
 	webtyp.com/ddl v0.0.64
 	webtyp.com/events v0.1.19
 	webtyp.com/layout v0.3.177
-	webtyp.com/model v0.2.33
+	webtyp.com/model v0.2.34
 	webtyp.com/orm v0.12.66
 	webtyp.com/rbac v0.0.78
 	webtyp.com/router v0.5.23
