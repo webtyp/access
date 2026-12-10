@@ -36,7 +36,7 @@ require (
 	webtyp.com/country v0.0.2 // indirect
 	webtyp.com/crypto v0.0.34 // indirect
 	webtyp.com/dbus v0.1.1 // indirect
-	webtyp.com/definitioncheck v0.0.14 // indirect
+	webtyp.com/definitioncheck v0.0.16 // indirect
 	webtyp.com/document v0.0.3 // indirect
 	webtyp.com/env v0.1.5 // indirect
 	webtyp.com/escape v0.1.0 // indirect

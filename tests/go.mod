@@ -31,7 +31,7 @@ require (
 	webtyp.com/crypto v0.0.34 // indirect
 	webtyp.com/css v0.4.40 // indirect
 	webtyp.com/dbus v0.1.1 // indirect
-	webtyp.com/definitioncheck v0.0.14 // indirect
+	webtyp.com/definitioncheck v0.0.16 // indirect
 	webtyp.com/document v0.0.3 // indirect
 	webtyp.com/dom v0.13.40 // indirect
 	webtyp.com/env v0.1.5 // indirect
