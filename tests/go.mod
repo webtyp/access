@@ -59,7 +59,7 @@ require (
 	webtyp.com/palette v0.0.47 // indirect
 	webtyp.com/preferences v0.0.27 // indirect
 	webtyp.com/print v0.0.4 // indirect
-	webtyp.com/rpc v0.2.52 // indirect
+	webtyp.com/rpc v0.2.56 // indirect
 	webtyp.com/securityevent v0.0.2 // indirect
 	webtyp.com/svg v0.3.46 // indirect
 	webtyp.com/time v0.6.8 // indirect
