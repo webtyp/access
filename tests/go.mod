@@ -5,7 +5,7 @@ go 1.27.4
 replace webtyp.com/access => ../
 
 require (
-	webtyp.com/access v0.0.104
+	webtyp.com/access v0.0.105
 	webtyp.com/auth v0.0.222
 	webtyp.com/crud v0.0.42
 	webtyp.com/ddl v0.0.64
@@ -56,7 +56,7 @@ require (
 	webtyp.com/lang v0.1.25 // indirect
 	webtyp.com/media v0.0.48 // indirect
 	webtyp.com/msgtype v0.1.2 // indirect
-	webtyp.com/palette v0.0.46 // indirect
+	webtyp.com/palette v0.0.47 // indirect
 	webtyp.com/preferences v0.0.2 // indirect
 	webtyp.com/print v0.0.4 // indirect
 	webtyp.com/rpc v0.2.52 // indirect
