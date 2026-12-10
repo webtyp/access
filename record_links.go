@@ -16,7 +16,7 @@ func (m *Module) LinkRecord(userID, module, recordID string) error {
 		Where(RecordLink_.UserId).Eq(userID).
 		Where(RecordLink_.Module).Eq(module).
 		Where(RecordLink_.RecordId).Eq(recordID)
-	existing, err := ReadOneRecordLink(qb, existing)
+	err := qb.ReadOne()
 	if err == nil && existing != nil && existing.Id != "" {
 		return nil
 	}
@@ -41,7 +41,8 @@ func (m *Module) LinkedRecords(userID, module string) ([]string, error) {
 		Where(RecordLink_.UserId).Eq(userID).
 		Where(RecordLink_.Module).Eq(module).
 		OrderBy(RecordLink_.CreatedAt).Asc()
-	ptrs, err := ReadAllRecordLink(qb)
+	var ptrs RecordLinkList
+	err := qb.ReadList(&ptrs)
 	if err != nil {
 		return nil, err
 	}

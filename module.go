@@ -80,14 +80,6 @@ func New(d Deps) (*Module, error) {
 	return &Module{db: d.DB, ids: d.IDs, users: d.Users, roles: d.Roles, project: d.ProjectID, assurance: d.Assurance}, nil
 }
 
-// mfa returns actions when the module requires multi-factor assurance, or 0 for single-factor apps (e.g. LAN RUT).
-func (m *Module) mfa(actions model.Action) model.Action {
-	if m.assurance == model.AssuranceMultiFactor {
-		return actions
-	}
-	return 0
-}
-
 
 // EnsureRole makes sure the role exists (creating it with name and
 // description if missing) and that every e-mail in emails holds it,

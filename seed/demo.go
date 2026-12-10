@@ -11,6 +11,10 @@ import (
 	"webtyp.com/events/inprocess"
 	"webtyp.com/model"
 	"webtyp.com/orm"
+	"webtyp.com/palette"
+	palettemigrate "webtyp.com/palette/migrate"
+	paletteseed "webtyp.com/palette/seed"
+	paletteui "webtyp.com/palette/ui"
 	"webtyp.com/rbac"
 	"webtyp.com/storage/mem"
 	"webtyp.com/unixid"
@@ -54,16 +58,27 @@ func Demo() (view.Demo, error) {
 	if err := Load(mod); err != nil {
 		return view.Demo{}, err
 	}
+	// The clinic palette: a role's colour is chosen from it, as in the app.
+	colors, err := palette.New(db, ids, demoProjectID)
+	if err != nil {
+		return view.Demo{}, err
+	}
+	if err := paletteseed.Load(colors); err != nil {
+		return view.Demo{}, err
+	}
 	return view.Demo{
 		Label:    string(ui.LabelGroup),
 		Timezone: "UTC",
-		ActingAs: demoActor,
-		Modules:  []crud.Module{mod},
+		Cases:    []view.DemoCase{{ActingAs: demoActor}},
+		Modules:  []crud.Module{mod, colors},
 		Migrations: []ddl.Step{
 			{Name: "auth", Run: authority.Migrate},
 			{Name: "rbac", Run: rbac.Migrate},
 			{Name: access.ModelName, Run: migrate.Migrate},
+			{Name: palette.ModelName, Run: palettemigrate.Migrate},
 		},
-		Screens: func(d view.BrowserDeps) []view.Screen { return ui.Screens(d.Caller) },
+		Screens: func(d view.BrowserDeps) []view.Screen {
+			return append(ui.Screens(d.Caller), paletteui.Screens(d)...)
+		},
 	}, nil
 }

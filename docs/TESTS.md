@@ -8,7 +8,7 @@
 | [TestAssignUser_Errors](../tests/people_test.go) | AssignUser Errors |
 | [TestAudit_RecordsActorEmail](../tests/audit_test.go) | Audit RecordsActorEmail |
 | [TestDeleteRole](../tests/roles_test.go) | DeleteRole |
-| [TestDemo_Valid](../tests/demo_test.go) | Demo Valid |
+| [TestDemo_EveryCaseOpens](../tests/demo_test.go) | every case of the demo opens as its person and shows its screens in the browser |
 | [TestEnsureRole_CreatesRoleAndUsers](../tests/bootstrap_test.go) | EnsureRole CreatesRoleAndUsers |
 | [TestEnsureRole_ExistingUser](../tests/bootstrap_test.go) | EnsureRole ExistingUser |
 | [TestEnsureRoleFor](../tests/people_test.go) | EnsureRoleFor |

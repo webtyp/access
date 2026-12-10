@@ -4,7 +4,6 @@ package access
 
 import (
 	"webtyp.com/model"
-	"webtyp.com/orm"
 	"webtyp.com/crud"
 	"webtyp.com/time"
 )
@@ -78,23 +77,6 @@ var AuditEntry_ = struct {
 	Target: "target",
 	Detail: "detail",
 	CreatedAt: "created_at",
-}
-
-func ReadOneAuditEntry(qb *orm.QB, model *AuditEntry) (*AuditEntry, error) {
-	err := qb.ReadOne()
-	if err != nil {
-		return nil, err
-	}
-	return model, nil
-}
-
-func ReadAllAuditEntry(qb *orm.QB) (AuditEntryList, error) {
-	var results AuditEntryList
-	err := qb.ReadAll(
-		func() model.Model { return &AuditEntry{} },
-		func(m model.Model) { results = append(results, m.(*AuditEntry)) },
-	)
-	return results, err
 }
 
 type RoleRecord struct {
@@ -174,23 +156,6 @@ var RoleRecord_ = struct {
 	ActorId: "actor_id",
 }
 
-func ReadOneRoleRecord(qb *orm.QB, model *RoleRecord) (*RoleRecord, error) {
-	err := qb.ReadOne()
-	if err != nil {
-		return nil, err
-	}
-	return model, nil
-}
-
-func ReadAllRoleRecord(qb *orm.QB) (RoleRecordList, error) {
-	var results RoleRecordList
-	err := qb.ReadAll(
-		func() model.Model { return &RoleRecord{} },
-		func(m model.Model) { results = append(results, m.(*RoleRecord)) },
-	)
-	return results, err
-}
-
 type Person struct {
 	Id string
 	Name string
@@ -250,23 +215,6 @@ var Person_ = struct {
 	Name: "name",
 	Email: "email",
 	Roles: "roles",
-}
-
-func ReadOnePerson(qb *orm.QB, model *Person) (*Person, error) {
-	err := qb.ReadOne()
-	if err != nil {
-		return nil, err
-	}
-	return model, nil
-}
-
-func ReadAllPerson(qb *orm.QB) (PersonList, error) {
-	var results PersonList
-	err := qb.ReadAll(
-		func() model.Model { return &Person{} },
-		func(m model.Model) { results = append(results, m.(*Person)) },
-	)
-	return results, err
 }
 
 type Assignment struct {
@@ -340,23 +288,6 @@ var Assignment_ = struct {
 	ActorId: "actor_id",
 }
 
-func ReadOneAssignment(qb *orm.QB, model *Assignment) (*Assignment, error) {
-	err := qb.ReadOne()
-	if err != nil {
-		return nil, err
-	}
-	return model, nil
-}
-
-func ReadAllAssignment(qb *orm.QB) (AssignmentList, error) {
-	var results AssignmentList
-	err := qb.ReadAll(
-		func() model.Model { return &Assignment{} },
-		func(m model.Model) { results = append(results, m.(*Assignment)) },
-	)
-	return results, err
-}
-
 type RecordLink struct {
 	Id string
 	UserId string
@@ -419,23 +350,6 @@ var RecordLink_ = struct {
 	CreatedAt: "created_at",
 }
 
-func ReadOneRecordLink(qb *orm.QB, model *RecordLink) (*RecordLink, error) {
-	err := qb.ReadOne()
-	if err != nil {
-		return nil, err
-	}
-	return model, nil
-}
-
-func ReadAllRecordLink(qb *orm.QB) (RecordLinkList, error) {
-	var results RecordLinkList
-	err := qb.ReadAll(
-		func() model.Model { return &RecordLink{} },
-		func(m model.Model) { results = append(results, m.(*RecordLink)) },
-	)
-	return results, err
-}
-
 // ModelName is the module identity: Definition.Name.
 const ModelName = "access"
 
@@ -451,7 +365,7 @@ func (m *Module) MountOperations(reg crud.Registry) {
 		NewList: func() model.ModelSlice { return &RoleRecordList{} },
 		Store: m.StoreRoleRecord(),
 		Rules: RoleRecordModel.Rules,
-		MFA: m.mfa(RoleRecordModel.MFA),
+		MFA: RoleRecordModel.MFA,
 		Create: func(a crud.CurrentUser, tx crud.Tx, rec model.Model) (crud.RuleAnswer, error) {
 			return rec.(*RoleRecord).Create(a, tx, m)
 		},
@@ -467,7 +381,7 @@ func (m *Module) MountOperations(reg crud.Registry) {
 		NewList: func() model.ModelSlice { return &AssignmentList{} },
 		Store: m.StoreAssignment(),
 		Rules: AssignmentModel.Rules,
-		MFA: m.mfa(AssignmentModel.MFA),
+		MFA: AssignmentModel.MFA,
 		Create: func(a crud.CurrentUser, tx crud.Tx, rec model.Model) (crud.RuleAnswer, error) {
 			return rec.(*Assignment).Create(a, tx, m)
 		},
@@ -480,13 +394,13 @@ func (m *Module) MountOperations(reg crud.Registry) {
 		NewList: func() model.ModelSlice { return &PersonList{} },
 		Store: m.StorePerson(),
 		Rules: PersonModel.Rules,
-		MFA: m.mfa(PersonModel.MFA),
+		MFA: PersonModel.MFA,
 	})
 	reg.AddStoredEntity(crud.StoredEntity{
 		Model: &AuditEntry{},
 		NewList: func() model.ModelSlice { return &AuditEntryList{} },
 		Store: m.StoreAuditEntry(),
 		Rules: AuditEntryModel.Rules,
-		MFA: m.mfa(AuditEntryModel.MFA),
+		MFA: AuditEntryModel.MFA,
 	})
 }

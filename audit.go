@@ -53,7 +53,8 @@ func (m *Module) ListAudit(search, after string, limit int64) ([]AuditEntry, err
 		qb = qb.Where(AuditEntry_.Id).Gt(after)
 	}
 	qb = qb.OrderBy(AuditEntry_.Id).Asc().Limit(int(limit))
-	ptrs, err := ReadAllAuditEntry(qb)
+	var ptrs AuditEntryList
+	err := qb.ReadList(&ptrs)
 	if err != nil {
 		return nil, err
 	}

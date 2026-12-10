@@ -1,18 +1,15 @@
+//go:build wasm
+
 package tests
 
 import (
 	"testing"
 
 	"webtyp.com/access/seed"
+	"webtyp.com/layout/app/demotest"
 )
 
-// The demo the webtyp daemon draws builds with its seed data and declares everything the chassis needs.
-func TestDemo_Valid(t *testing.T) {
-	d, err := seed.Demo()
-	if err != nil {
-		t.Fatal(err)
-	}
-	if err := d.Validate(); err != nil {
-		t.Fatal(err)
-	}
+// Every case of the demo opens as its person and shows its screens in the browser.
+func TestDemo_EveryCaseOpens(t *testing.T) {
+	demotest.EveryCase(t, seed.Demo)
 }
