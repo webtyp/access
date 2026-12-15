@@ -1,5 +1,5 @@
-webtyp.com/auth v0.0.222 h1:VeFeVoWcGBUr6lGmk/ew6eif5YqfetO1nGmG6l9dfWc=
-webtyp.com/auth v0.0.222/go.mod h1:xVaO1cv2eqX1qikqhbyzRNL8no817o4YhX57MRXzLjA=
+webtyp.com/auth v0.0.238 h1:qjwez8Jq4RxfCjD1SBqO5Rva9ogwQhkUpuCBckbV9dE=
+webtyp.com/auth v0.0.238/go.mod h1:JR9O2uS7zsMoZMs0cmo6xAhLCgsrtDzkoqIIwuRsG9Q=
 webtyp.com/await v0.1.2 h1:0rZLLCvu+y/8CJU0YH2ZGi/OLygZwZTBJIrGi0+Z0Fg=
 webtyp.com/await v0.1.2/go.mod h1:SiF0Y5G9XEnN5u6SISxLU4GW/8y9ENR1K3fQF1uHMCQ=
 webtyp.com/base64 v0.0.6 h1:Tkr9Y/s3RLa6yuatk5Tdwdc90NhDP6pNYO1HQG9iIHM=
@@ -26,8 +26,8 @@ webtyp.com/definitioncheck v0.0.16 h1:sI6HvwEU3K8evFW7B0mdugLstxrL57EtX2Xog/7CsQ
 webtyp.com/definitioncheck v0.0.16/go.mod h1:FBEFJVdv932pYA5OtNaSX1J4Qf6F8w0cXkbgkrpWCpc=
 webtyp.com/document v0.0.3 h1:pt4CyijxyNwMLssILM5eQ/Z4GxRFI/HXkAmMJd0se3E=
 webtyp.com/document v0.0.3/go.mod h1:74ifdxgeIT0SBw8PNIMDV9QXaQis82FBpiWm1Jcr+Jc=
-webtyp.com/dom v0.13.40 h1:8TwXK1CMgUBuOHgtHsR96RUqan67Is+/PiUy9hPvmOU=
-webtyp.com/dom v0.13.40/go.mod h1:nUved2ZQuMHdQxSPeHkHpA1FEU8KDKLxFf0l3GN61Dw=
+webtyp.com/dom v0.13.41 h1:ohsqmdJrp2OR9l0Q7/4ckSbX23R07cInUsCzh/7pR78=
+webtyp.com/dom v0.13.41/go.mod h1:nUved2ZQuMHdQxSPeHkHpA1FEU8KDKLxFf0l3GN61Dw=
 webtyp.com/env v0.1.5 h1:hEQ8GLSXXYWQyjxdBB9BjJjxNxL+kuPaC9Vophcn2Uo=
 webtyp.com/env v0.1.5/go.mod h1:uo0Kwo7aK/Xsp4e0qGjHat1T4A95ZBeWUyPQSZOiX/c=
 webtyp.com/escape v0.1.0 h1:LvAiviOM15TUiJBUK4CO7TLp3oAQ+GoKunaVTVKsklA=

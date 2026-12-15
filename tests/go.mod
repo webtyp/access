@@ -6,7 +6,7 @@ replace webtyp.com/access => ../
 
 require (
 	webtyp.com/access v0.0.105
-	webtyp.com/auth v0.0.222
+	webtyp.com/auth v0.0.238
 	webtyp.com/crud v0.0.42
 	webtyp.com/ddl v0.0.64
 	webtyp.com/events v0.1.19
