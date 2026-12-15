@@ -44,7 +44,7 @@ require (
 	webtyp.com/filepath v0.1.3 // indirect
 	webtyp.com/files v0.0.4 // indirect
 	webtyp.com/filetype v0.1.5 // indirect
-	webtyp.com/font v0.0.5 // indirect
+	webtyp.com/font v0.0.7 // indirect
 	webtyp.com/json v0.5.40 // indirect
 	webtyp.com/keyring v0.2.11 // indirect
 	webtyp.com/msgtype v0.1.2 // indirect

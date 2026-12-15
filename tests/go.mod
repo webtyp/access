@@ -42,7 +42,7 @@ require (
 	webtyp.com/files v0.0.4 // indirect
 	webtyp.com/filetype v0.1.5 // indirect
 	webtyp.com/fmt v1.0.5 // indirect
-	webtyp.com/font v0.0.5 // indirect
+	webtyp.com/font v0.0.7 // indirect
 	webtyp.com/form v0.4.95 // indirect
 	webtyp.com/gamepad v0.0.3 // indirect
 	webtyp.com/html v0.0.36 // indirect
