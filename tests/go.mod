@@ -10,13 +10,13 @@ require (
 	webtyp.com/crud v0.0.54
 	webtyp.com/ddl v0.0.67
 	webtyp.com/events v0.1.23
-	webtyp.com/layout v0.3.185
-	webtyp.com/model v0.2.36
+	webtyp.com/layout v0.3.191
+	webtyp.com/model v0.2.37
 	webtyp.com/orm v0.12.77
 	webtyp.com/rbac v0.0.88
 	webtyp.com/router v0.5.28
 	webtyp.com/storage v0.2.15
-	webtyp.com/view v0.6.132
+	webtyp.com/view v0.6.133
 )
 
 require (
@@ -26,17 +26,16 @@ require (
 	webtyp.com/buildassets v0.0.1 // indirect
 	webtyp.com/calendar v0.1.1 // indirect
 	webtyp.com/color v0.1.20 // indirect
-	webtyp.com/components v0.8.99 // indirect
-	webtyp.com/context v0.0.23 // indirect
+	webtyp.com/components v0.8.100 // indirect
 	webtyp.com/country v0.0.6 // indirect
 	webtyp.com/crypto v0.0.34 // indirect
 	webtyp.com/css v0.4.44 // indirect
 	webtyp.com/dbus v0.1.1 // indirect
 	webtyp.com/definitioncheck v0.0.18 // indirect
-	webtyp.com/document v0.0.6 // indirect
-	webtyp.com/dom v0.13.42 // indirect
+	webtyp.com/document v0.0.7 // indirect
+	webtyp.com/dom v0.13.45 // indirect
 	webtyp.com/env v0.1.7 // indirect
-	webtyp.com/erd v0.0.65 // indirect
+	webtyp.com/erd v0.0.85 // indirect
 	webtyp.com/escape v0.1.0 // indirect
 	webtyp.com/fetch v0.1.34 // indirect
 	webtyp.com/filepath v0.1.3 // indirect
@@ -50,16 +49,15 @@ require (
 	webtyp.com/icons v0.0.60 // indirect
 	webtyp.com/image v0.1.30 // indirect
 	webtyp.com/input v0.2.20 // indirect
-	webtyp.com/js v0.1.12 // indirect
 	webtyp.com/json v0.5.40 // indirect
 	webtyp.com/jsvalue v0.1.6 // indirect
 	webtyp.com/keyring v0.2.12 // indirect
 	webtyp.com/lang v0.1.25 // indirect
-	webtyp.com/media v0.0.51 // indirect
+	webtyp.com/media v0.0.53 // indirect
 	webtyp.com/msgtype v0.1.2 // indirect
 	webtyp.com/palette v0.0.47 // indirect
-	webtyp.com/preferences v0.0.27 // indirect
-	webtyp.com/print v0.0.4 // indirect
+	webtyp.com/preferences v0.0.32 // indirect
+	webtyp.com/print v0.0.6 // indirect
 	webtyp.com/rpc v0.2.62 // indirect
 	webtyp.com/securityevent v0.0.12 // indirect
 	webtyp.com/svg v0.3.46 // indirect
@@ -67,5 +65,5 @@ require (
 	webtyp.com/unixid v0.3.7 // indirect
 	webtyp.com/user v0.3.36 // indirect
 	webtyp.com/widget v0.6.61 // indirect
-	webtyp.com/widgetstyle v0.0.10 // indirect
+	webtyp.com/widgetstyle v0.0.11 // indirect
 )
