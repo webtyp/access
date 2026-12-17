@@ -3,7 +3,7 @@ module webtyp.com/access
 go 1.27.4
 
 require (
-	webtyp.com/auth v0.0.243
+	webtyp.com/auth v0.0.244
 	webtyp.com/crud v0.0.55
 	webtyp.com/css v0.4.44
 	webtyp.com/ddl v0.0.68
@@ -17,12 +17,12 @@ require (
 	webtyp.com/lang v0.1.25
 	webtyp.com/model v0.2.37
 	webtyp.com/orm v0.12.78
-	webtyp.com/palette v0.0.51
+	webtyp.com/palette v0.0.52
 	webtyp.com/rbac v0.0.91
 	webtyp.com/router v0.5.28
 	webtyp.com/rpc v0.2.63
 	webtyp.com/storage v0.2.16
-	webtyp.com/svg v0.3.46
+	webtyp.com/svg v0.3.56
 	webtyp.com/time v0.6.8
 	webtyp.com/unixid v0.3.7
 	webtyp.com/view v0.6.136
