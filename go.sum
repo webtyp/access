@@ -1,5 +1,5 @@
-webtyp.com/auth v0.0.242 h1:VFHtnCcXzS4KGss/D2FpkF6polY6RDIfXmV7L2gZpl4=
-webtyp.com/auth v0.0.242/go.mod h1:dmYcFauTpbS+t9yCgfJe86N0ELVCKSCvGDfm2CYAiv8=
+webtyp.com/auth v0.0.243 h1:dhuFQSUhxVatjYCRZeLatJwNmuvwE35EpiPPLsEi4XQ=
+webtyp.com/auth v0.0.243/go.mod h1:gHMOVJu0OYYc4NyUjtUYR02Nv5CrayXRUF8sUshlCjo=
 webtyp.com/backoff v0.2.5 h1:0vNdvZ0pPAamWNivts1NfQizHdxYpRE1/i2sRm1xJj8=
 webtyp.com/backoff v0.2.5/go.mod h1:/Urxi5evmb2REuX0GeZX2nSb0P3YCWkZOpj/1zXE14w=
 webtyp.com/base64 v0.0.6 h1:Tkr9Y/s3RLa6yuatk5Tdwdc90NhDP6pNYO1HQG9iIHM=
@@ -86,5 +86,5 @@ webtyp.com/view v0.6.136 h1:P/hb897n3ND2i+PDBFBRsYAUJkk/3xNzU9MxAW8ZLSo=
 webtyp.com/view v0.6.136/go.mod h1:SvAFHb/ZLLOoWEXuJVKh5r80LNxHlo3m44bT5oOVfao=
 webtyp.com/widget v0.6.61 h1:5w8noVlYOguTy0C2er5x2G9u2wX6KCqKw99/US7Ckos=
 webtyp.com/widget v0.6.61/go.mod h1:wmN0SwRv7fnft2YvECRTFySNsOCCWPslBmRaLcTSMZg=
-webtyp.com/widgetstyle v0.0.10 h1:/t/Xl1C+aac0mb2NloOwdWH88T3oQCb6diVP0Ucozrc=
-webtyp.com/widgetstyle v0.0.10/go.mod h1:OY8bPqnUgLPwTSxMi3Uv+LMsl5Ed80orjdXOFzvtZa8=
+webtyp.com/widgetstyle v0.0.11 h1:T8avTXEGPLDNryhI7JaewS3MUxHo0ZtlaX46V0tJbDE=
+webtyp.com/widgetstyle v0.0.11/go.mod h1:OY8bPqnUgLPwTSxMi3Uv+LMsl5Ed80orjdXOFzvtZa8=

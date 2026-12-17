@@ -5,8 +5,8 @@ go 1.27.4
 replace webtyp.com/access => ../
 
 require (
-	webtyp.com/access v0.0.109
-	webtyp.com/auth v0.0.242
+	webtyp.com/access v0.0.110
+	webtyp.com/auth v0.0.243
 	webtyp.com/crud v0.0.55
 	webtyp.com/ddl v0.0.68
 	webtyp.com/events v0.1.23
@@ -26,7 +26,7 @@ require (
 	webtyp.com/buildassets v0.0.1 // indirect
 	webtyp.com/calendar v0.1.1 // indirect
 	webtyp.com/color v0.1.20 // indirect
-	webtyp.com/components v0.8.100 // indirect
+	webtyp.com/components v0.8.103 // indirect
 	webtyp.com/country v0.0.6 // indirect
 	webtyp.com/crypto v0.0.34 // indirect
 	webtyp.com/css v0.4.44 // indirect
@@ -44,7 +44,7 @@ require (
 	webtyp.com/fmt v1.0.5 // indirect
 	webtyp.com/font v0.0.8 // indirect
 	webtyp.com/form v0.4.95 // indirect
-	webtyp.com/gamepad v0.0.3 // indirect
+	webtyp.com/gamepad v0.0.4 // indirect
 	webtyp.com/html v0.0.36 // indirect
 	webtyp.com/icons v0.0.61 // indirect
 	webtyp.com/image v0.1.30 // indirect
@@ -53,10 +53,10 @@ require (
 	webtyp.com/jsvalue v0.1.6 // indirect
 	webtyp.com/keyring v0.2.12 // indirect
 	webtyp.com/lang v0.1.25 // indirect
-	webtyp.com/media v0.0.53 // indirect
+	webtyp.com/media v0.0.54 // indirect
 	webtyp.com/msgtype v0.1.2 // indirect
 	webtyp.com/palette v0.0.51 // indirect
-	webtyp.com/preferences v0.0.32 // indirect
+	webtyp.com/preferences v0.0.35 // indirect
 	webtyp.com/print v0.0.6 // indirect
 	webtyp.com/rpc v0.2.63 // indirect
 	webtyp.com/securityevent v0.0.12 // indirect
