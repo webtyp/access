@@ -2,12 +2,17 @@ package ui
 
 import (
 	"webtyp.com/access"
+	passkey "webtyp.com/auth/passkey/wire"
 	"webtyp.com/crud"
 	. "webtyp.com/dom"
+	"webtyp.com/fetch"
 	. "webtyp.com/html"
+	"webtyp.com/json"
 	"webtyp.com/lang"
 	"webtyp.com/model"
 	"webtyp.com/router"
+	"webtyp.com/rpc"
+	"webtyp.com/view"
 	"webtyp.com/widget"
 )
 
@@ -51,13 +56,19 @@ const (
 	textInviteAction  lang.Text = "Assign"
 	textNoRoles       lang.Text = "No roles assigned"
 	textPickRole      lang.Text = "Select role"
+	textMFARequired   lang.Text = "This section requires a second factor"
+	textVerifyPasskey lang.Text = "Verify with passkey"
+	textEnrollPasskey lang.Text = "Register passkey"
+	textInvitePasskey lang.Text = "Invite passkey"
+	textRevokePasskey lang.Text = "Revoke passkeys"
 )
 
 // AssignmentsView lists one row per person with coloured chips for all their roles
 // and lets an administrator toggle multiple roles per person directly.
 type AssignmentsView struct {
 	Element
-	caller router.Caller
+	caller       router.Caller
+	secondFactor view.SecondFactor
 
 	people      []*access.Person
 	roles       []*access.RoleRecord
@@ -68,6 +79,9 @@ type AssignmentsView struct {
 	inviteEmail *SignalString
 	inviteRole  *SignalString
 	errMsg      *SignalString
+	mfaRequired *SignalBool
+	passkeyCode *SignalString
+	issuedCode  *SignalString
 	body        *SignalNodes
 	roleSelect  *SignalNodes
 }
@@ -77,15 +91,24 @@ func (v *AssignmentsView) WidgetKind() widget.Kind { return widget.Region }
 
 // NewAssignmentsView creates the multi-role assignments screen component.
 func NewAssignmentsView(caller router.Caller) Component {
+	return NewAssignmentsViewWithSecondFactor(caller, nil)
+}
+
+// NewAssignmentsViewWithSecondFactor creates the multi-role assignments screen with second-factor step-up support.
+func NewAssignmentsViewWithSecondFactor(caller router.Caller, sf view.SecondFactor) Component {
 	return &AssignmentsView{
-		caller:      caller,
-		search:      NewString(""),
-		expandedID:  NewString(""),
-		inviteEmail: NewString(""),
-		inviteRole:  NewString(""),
-		errMsg:      NewString(""),
-		body:        NewNodes(),
-		roleSelect:  NewNodes(),
+		caller:       caller,
+		secondFactor: sf,
+		search:       NewString(""),
+		expandedID:   NewString(""),
+		inviteEmail:  NewString(""),
+		inviteRole:   NewString(""),
+		errMsg:       NewString(""),
+		mfaRequired:  NewBool(false),
+		passkeyCode:  NewString(""),
+		issuedCode:   NewString(""),
+		body:         NewNodes(),
+		roleSelect:   NewNodes(),
 	}
 }
 
@@ -96,6 +119,7 @@ func (v *AssignmentsView) Activate() {
 
 func (v *AssignmentsView) reload() {
 	v.errMsg.Set("")
+	v.mfaRequired.Set(false)
 	var people access.PersonList
 	var roles access.RoleRecordList
 	var assigns access.AssignmentList
@@ -103,7 +127,11 @@ func (v *AssignmentsView) reload() {
 
 	done := func(err error) {
 		if err != nil {
-			v.errMsg.Set(err.Error())
+			if rpcErr, ok := err.(*rpc.Error); ok && rpcErr.Challenge == router.ChallengeMFARequired {
+				v.mfaRequired.Set(true)
+			} else {
+				v.errMsg.Set(err.Error())
+			}
 		}
 		pending--
 		if pending == 0 {
@@ -313,6 +341,13 @@ func (v *AssignmentsView) rebuildList() {
 				btn.OnClick(func(Event) { v.toggleRole(uid, code) })
 				toggles.Child(btn)
 			}
+			invitePK := Button().Attr("type", "button").Set(clsAssignBtn.AsAttr()).
+				Text(lang.Translate(textInvitePasskey).String()).
+				OnClick(func(Event) { v.invitePasskey(uid) })
+			revokePK := Button().Attr("type", "button").Set(clsAssignBtn.AsAttr()).
+				Text(lang.Translate(textRevokePasskey).String()).
+				OnClick(func(Event) { v.revokePasskeys(uid) })
+			toggles.Child(invitePK, revokePK)
 			card.Child(toggles)
 		}
 
@@ -368,9 +403,75 @@ func (v *AssignmentsView) Render() *Element {
 	errLine := Show(DeriveBool(func() bool { return v.errMsg.Get() != "" }), func() *Element {
 		return P().Set(clsAssignError.AsAttr()).BindText(v.errMsg)
 	})
+	mfaCard := Show(v.mfaRequired, func() *Element {
+		msg := P().Text(lang.Translate(textMFARequired).String())
+		if v.secondFactor == nil {
+			return Div().Set(clsAssignCard.AsAttr()).Child(msg)
+		}
+		verifyBtn := Button().Attr("type", "button").Set(clsAssignBtn.AsAttr()).
+			Text(lang.Translate(textVerifyPasskey).String()).
+			OnClick(func(Event) {
+				v.secondFactor.Verify(func(err error) {
+					if err != nil {
+						v.errMsg.Set(err.Error())
+						return
+					}
+					v.reload()
+				})
+			})
+		codeIn := NewElement("input").Attr("type", "text").Attr("name", "passkey-invitation-code").
+			Attr("placeholder", "00000-00000").Set(clsAssignInput.AsAttr()).Bind(v.passkeyCode).
+			OnInput(func(e Event) { v.passkeyCode.Set(e.TargetValue()) })
+		enrollBtn := Button().Attr("type", "button").Set(clsAssignBtn.AsAttr()).
+			Text(lang.Translate(textEnrollPasskey).String()).
+			OnClick(func(Event) {
+				v.secondFactor.Enroll(v.passkeyCode.Get(), func(err error) {
+					if err != nil {
+						v.errMsg.Set(err.Error())
+						return
+					}
+					v.reload()
+				})
+			})
+		return Div().Set(clsAssignCard.AsAttr()).Child(msg, verifyBtn, codeIn, enrollBtn)
+	})
+	issuedBanner := Show(DeriveBool(func() bool { return v.issuedCode.Get() != "" }), func() *Element {
+		return P().Set(clsAssignCard.AsAttr()).BindText(v.issuedCode)
+	})
 
 	header := Div().Set(clsAssignHeader.AsAttr()).Child(searchInput, inviteBar)
 	list := Div().Set(clsAssignList.AsAttr()).BindChildren(v.body)
 
-	return Div().Set(clsAssignRoot.AsAttr()).Child(header, errLine, list)
+	return Div().Set(clsAssignRoot.AsAttr()).Child(header, errLine, mfaCard, issuedBanner, list)
+}
+
+func (v *AssignmentsView) invitePasskey(userID string) {
+	v.errMsg.Set("")
+	v.issuedCode.Set("")
+	fetch.Post(passkey.PathInvite).ContentTypeJSON().Body([]byte(`{"user_id":"` + userID + `"}`)).Send(func(resp *fetch.Response, err error) {
+		if err != nil || resp == nil || resp.Status != 200 {
+			v.errMsg.Set("could not create passkey invitation")
+			return
+		}
+		var out passkeyCodeResp
+		if json.Decode(resp.Text(), &out) == nil && out.Code != "" {
+			v.issuedCode.Set(out.Code)
+		}
+	})
+}
+
+func (v *AssignmentsView) revokePasskeys(userID string) {
+	v.errMsg.Set("")
+	fetch.Post(passkey.PathRevoke).ContentTypeJSON().Body([]byte(`{"user_id":"` + userID + `"}`)).Send(func(resp *fetch.Response, err error) {
+		if err != nil || resp == nil || resp.Status != 204 {
+			v.errMsg.Set("could not revoke passkeys")
+		}
+	})
+}
+
+type passkeyCodeResp struct{ Code string }
+
+func (r *passkeyCodeResp) IsNil() bool { return r == nil }
+func (r *passkeyCodeResp) DecodeFields(rd model.FieldReader) {
+	r.Code, _ = rd.String("code")
 }

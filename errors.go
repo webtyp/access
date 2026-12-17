@@ -1,5 +1,7 @@
 package access
 
+import "webtyp.com/model"
+
 type domainError string
 
 func (e domainError) Error() string { return string(e) }
@@ -18,4 +20,6 @@ const (
 	ErrNoRoleCode   domainError = "access: a role code is required"
 	ErrAssignmentID domainError = "access: assignment id must be <role_code>/<user_id>"
 	ErrUserNotFound domainError = "access: user not found"
+	// ErrRowNotFound: the role, assignment or person asked for does not exist (crud answers 404, never an internal error).
+	ErrRowNotFound model.NotFound = "access: that role, assignment or person does not exist"
 )

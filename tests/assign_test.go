@@ -4,8 +4,10 @@ import (
 	"testing"
 
 	"webtyp.com/access"
+	"webtyp.com/crud"
 	"webtyp.com/model"
 	"webtyp.com/rbac"
+	"webtyp.com/router"
 )
 
 func TestAssign_CreatesUserAndLists(t *testing.T) {
@@ -49,5 +51,40 @@ func TestRevoke_BadID(t *testing.T) {
 	err := m.Revoke("", "only-one-part")
 	if err != access.ErrAssignmentID {
 		t.Errorf("expected ErrAssignmentID, got %v", err)
+	}
+}
+
+func TestAssignment_CreateThroughCrudAndList(t *testing.T) {
+	m, authMod, _ := newEnv(t, model.AssuranceSingleFactor)
+	if err := m.SaveRole("", access.RoleRecord{Code: "recep", Name: "Recepción"}); err != nil {
+		t.Fatalf("SaveRole: %v", err)
+	}
+	admin, _ := authMod.CreateUser("", "Admin", "")
+	staff, _ := authMod.CreateUser("", "Staff One", "")
+
+	caller := crud.LoopbackActingAs(nil, admin.Id, m)
+	var callErr error
+	caller.Call(
+		router.Operation{Module: access.ModelName, Entity: access.AssignmentModel.Name, Action: model.Create},
+		&crud.CreateArgs{Records: []model.Model{&access.Assignment{UserId: staff.Id, RoleCode: "recep"}}},
+		nil,
+		func(err error) { callErr = err },
+	)
+	if callErr != nil {
+		t.Fatalf("create access_assignment: %v", callErr)
+	}
+
+	var list access.AssignmentList
+	caller.Call(
+		router.Operation{Module: access.ModelName, Entity: access.AssignmentModel.Name, Action: model.Read},
+		&crud.ReadArgs{Filter: &access.Assignment{}},
+		&list,
+		func(err error) { callErr = err },
+	)
+	if callErr != nil {
+		t.Fatalf("read access_assignment: %v", callErr)
+	}
+	if len(list) != 1 || list[0].RoleCode != "recep" {
+		t.Fatalf("got %+v, want 1 assignment with role_code recep", list)
 	}
 }

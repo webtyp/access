@@ -21,7 +21,7 @@ func (s *roleStore) ReadOne(rec model.Model, id string) error {
 	r, err := s.d.roles.GetRoleByCode(s.d.project, model.RoleCode(id))
 	if err != nil {
 		if rbac.IsRoleNotFound(err) {
-			return fmt.Err("not found")
+			return ErrRowNotFound
 		}
 		return err
 	}
@@ -126,7 +126,7 @@ type assignmentStore struct {
 func (s *assignmentStore) ReadOne(rec model.Model, id string) error {
 	code, userID, ok := splitAssignmentID(id)
 	if !ok {
-		return fmt.Err("not found")
+		return ErrRowNotFound
 	}
 	ids, err := s.d.roles.UsersInRole(s.d.project, model.RoleCode(code))
 	if err != nil {
@@ -140,7 +140,7 @@ func (s *assignmentStore) ReadOne(rec model.Model, id string) error {
 		}
 	}
 	if !found {
-		return fmt.Err("not found")
+		return ErrRowNotFound
 	}
 
 	target := rec.(*Assignment)
@@ -220,7 +220,7 @@ type personStore struct {
 func (s *personStore) ReadOne(rec model.Model, id string) error {
 	u, err := s.d.users.UserByID(id)
 	if err != nil {
-		return fmt.Err("not found")
+		return ErrRowNotFound
 	}
 
 	target := rec.(*Person)

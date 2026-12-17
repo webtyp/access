@@ -5,6 +5,7 @@
 | [TestAssignByEmail_Invite](../tests/people_test.go) | AssignByEmail Invite |
 | [TestAssign_CreatesUserAndLists](../tests/assign_test.go) | Assign CreatesUserAndLists |
 | [TestAssign_UnknownRole](../tests/assign_test.go) | Assign UnknownRole |
+| [TestAssignment_CreateThroughCrudAndList](../tests/assign_test.go) | Assignment CreateThroughCrudAndList |
 | [TestAssignUser_Errors](../tests/people_test.go) | AssignUser Errors |
 | [TestAudit_RecordsActorEmail](../tests/audit_test.go) | Audit RecordsActorEmail |
 | [TestDeleteRole](../tests/roles_test.go) | DeleteRole |
