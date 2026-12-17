@@ -5,15 +5,15 @@ go 1.27.4
 replace webtyp.com/access => ../
 
 require (
-	webtyp.com/access v0.0.107
-	webtyp.com/auth v0.0.240
+	webtyp.com/access v0.0.108
+	webtyp.com/auth v0.0.241
 	webtyp.com/crud v0.0.55
 	webtyp.com/ddl v0.0.68
 	webtyp.com/events v0.1.23
 	webtyp.com/layout v0.3.191
 	webtyp.com/model v0.2.37
-	webtyp.com/orm v0.12.77
-	webtyp.com/rbac v0.0.90
+	webtyp.com/orm v0.12.78
+	webtyp.com/rbac v0.0.91
 	webtyp.com/router v0.5.28
 	webtyp.com/storage v0.2.16
 	webtyp.com/view v0.6.135
