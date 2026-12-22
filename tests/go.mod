@@ -5,7 +5,7 @@ go 1.27.4
 replace webtyp.com/access => ../
 
 require (
-	webtyp.com/access v0.0.118
+	webtyp.com/access v0.0.119
 	webtyp.com/auth v0.0.246
 	webtyp.com/crud v0.0.57
 	webtyp.com/ddl v0.0.68
