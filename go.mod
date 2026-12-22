@@ -42,14 +42,14 @@ require (
 	webtyp.com/dbus v0.1.1 // indirect
 	webtyp.com/definitioncheck v0.0.18 // indirect
 	webtyp.com/document v0.0.6 // indirect
-	webtyp.com/env v0.1.8 // indirect
+	webtyp.com/env v0.1.9 // indirect
 	webtyp.com/escape v0.1.0 // indirect
 	webtyp.com/filepath v0.1.3 // indirect
 	webtyp.com/files v0.0.4 // indirect
 	webtyp.com/filetype v0.1.5 // indirect
 	webtyp.com/font v0.0.8 // indirect
 	webtyp.com/js v0.1.14 // indirect
-	webtyp.com/keyring v0.2.13 // indirect
+	webtyp.com/keyring v0.2.14 // indirect
 	webtyp.com/msgtype v0.1.2 // indirect
 	webtyp.com/securityevent v0.0.13 // indirect
 	webtyp.com/user v0.3.36 // indirect
