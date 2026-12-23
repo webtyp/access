@@ -34,7 +34,7 @@ require (
 	webtyp.com/document v0.0.7 // indirect
 	webtyp.com/dom v0.13.48 // indirect
 	webtyp.com/env v0.1.10 // indirect
-	webtyp.com/erd v0.0.86 // indirect
+	webtyp.com/erd v0.0.90 // indirect
 	webtyp.com/escape v0.1.0 // indirect
 	webtyp.com/fetch v0.1.34 // indirect
 	webtyp.com/filepath v0.1.3 // indirect
