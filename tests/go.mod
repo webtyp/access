@@ -5,17 +5,17 @@ go 1.27.4
 replace webtyp.com/access => ../
 
 require (
-	webtyp.com/access v0.0.119
+	webtyp.com/access v0.0.120
 	webtyp.com/auth v0.0.246
-	webtyp.com/crud v0.0.57
-	webtyp.com/ddl v0.0.68
-	webtyp.com/events v0.1.23
+	webtyp.com/crud v0.0.58
+	webtyp.com/ddl v0.0.69
+	webtyp.com/events v0.1.24
 	webtyp.com/layout v0.3.204
-	webtyp.com/model v0.2.37
-	webtyp.com/orm v0.12.80
-	webtyp.com/rbac v0.0.93
-	webtyp.com/router v0.5.29
-	webtyp.com/storage v0.2.16
+	webtyp.com/model v0.2.38
+	webtyp.com/orm v0.12.81
+	webtyp.com/rbac v0.0.94
+	webtyp.com/router v0.5.30
+	webtyp.com/storage v0.2.17
 	webtyp.com/view v0.6.138
 )
 
@@ -24,7 +24,7 @@ require (
 	webtyp.com/backoff v0.2.6 // indirect
 	webtyp.com/base64 v0.0.6 // indirect
 	webtyp.com/calendar v0.1.1 // indirect
-	webtyp.com/color v0.1.20 // indirect
+	webtyp.com/color v0.1.21 // indirect
 	webtyp.com/components v0.8.105 // indirect
 	webtyp.com/context v0.0.23 // indirect
 	webtyp.com/country v0.0.6 // indirect
@@ -54,14 +54,14 @@ require (
 	webtyp.com/lang v0.1.25 // indirect
 	webtyp.com/media v0.0.58 // indirect
 	webtyp.com/msgtype v0.1.2 // indirect
-	webtyp.com/palette v0.0.54 // indirect
+	webtyp.com/palette v0.0.55 // indirect
 	webtyp.com/preferences v0.0.35 // indirect
 	webtyp.com/print v0.0.6 // indirect
-	webtyp.com/rpc v0.2.66 // indirect
-	webtyp.com/securityevent v0.0.13 // indirect
+	webtyp.com/rpc v0.2.67 // indirect
+	webtyp.com/securityevent v0.0.14 // indirect
 	webtyp.com/svg v0.3.56 // indirect
 	webtyp.com/time v0.6.9 // indirect
 	webtyp.com/unixid v0.3.8 // indirect
-	webtyp.com/user v0.3.36 // indirect
+	webtyp.com/user v0.3.37 // indirect
 	webtyp.com/widget v0.6.61 // indirect
 )
