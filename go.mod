@@ -4,7 +4,7 @@ go 1.27.4
 
 require (
 	webtyp.com/auth v0.0.246
-	webtyp.com/crud v0.0.58
+	webtyp.com/crud v0.0.59
 	webtyp.com/css v0.4.44
 	webtyp.com/ddl v0.0.69
 	webtyp.com/dom v0.13.47
@@ -16,11 +16,11 @@ require (
 	webtyp.com/json v0.5.40
 	webtyp.com/lang v0.1.25
 	webtyp.com/model v0.2.38
-	webtyp.com/orm v0.12.81
-	webtyp.com/palette v0.0.55
-	webtyp.com/rbac v0.0.94
+	webtyp.com/orm v0.12.82
+	webtyp.com/palette v0.0.56
+	webtyp.com/rbac v0.0.95
 	webtyp.com/router v0.5.30
-	webtyp.com/rpc v0.2.67
+	webtyp.com/rpc v0.2.68
 	webtyp.com/storage v0.2.17
 	webtyp.com/svg v0.3.56
 	webtyp.com/time v0.6.9
@@ -40,7 +40,7 @@ require (
 	webtyp.com/country v0.0.6 // indirect
 	webtyp.com/crypto v0.0.34 // indirect
 	webtyp.com/dbus v0.1.1 // indirect
-	webtyp.com/definitioncheck v0.0.19 // indirect
+	webtyp.com/definitioncheck v0.0.20 // indirect
 	webtyp.com/document v0.0.6 // indirect
 	webtyp.com/env v0.1.10 // indirect
 	webtyp.com/escape v0.1.0 // indirect

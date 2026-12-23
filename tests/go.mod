@@ -5,15 +5,15 @@ go 1.27.4
 replace webtyp.com/access => ../
 
 require (
-	webtyp.com/access v0.0.120
+	webtyp.com/access v0.0.121
 	webtyp.com/auth v0.0.246
-	webtyp.com/crud v0.0.58
+	webtyp.com/crud v0.0.59
 	webtyp.com/ddl v0.0.69
 	webtyp.com/events v0.1.24
 	webtyp.com/layout v0.3.204
 	webtyp.com/model v0.2.38
-	webtyp.com/orm v0.12.81
-	webtyp.com/rbac v0.0.94
+	webtyp.com/orm v0.12.82
+	webtyp.com/rbac v0.0.95
 	webtyp.com/router v0.5.30
 	webtyp.com/storage v0.2.17
 	webtyp.com/view v0.6.138
@@ -30,7 +30,7 @@ require (
 	webtyp.com/country v0.0.6 // indirect
 	webtyp.com/crypto v0.0.34 // indirect
 	webtyp.com/dbus v0.1.1 // indirect
-	webtyp.com/definitioncheck v0.0.19 // indirect
+	webtyp.com/definitioncheck v0.0.20 // indirect
 	webtyp.com/document v0.0.7 // indirect
 	webtyp.com/dom v0.13.48 // indirect
 	webtyp.com/env v0.1.10 // indirect
@@ -54,10 +54,10 @@ require (
 	webtyp.com/lang v0.1.25 // indirect
 	webtyp.com/media v0.0.58 // indirect
 	webtyp.com/msgtype v0.1.2 // indirect
-	webtyp.com/palette v0.0.55 // indirect
+	webtyp.com/palette v0.0.56 // indirect
 	webtyp.com/preferences v0.0.35 // indirect
 	webtyp.com/print v0.0.6 // indirect
-	webtyp.com/rpc v0.2.67 // indirect
+	webtyp.com/rpc v0.2.68 // indirect
 	webtyp.com/securityevent v0.0.14 // indirect
 	webtyp.com/svg v0.3.56 // indirect
 	webtyp.com/time v0.6.9 // indirect
