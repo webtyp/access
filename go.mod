@@ -3,7 +3,7 @@ module webtyp.com/access
 go 1.27.4
 
 require (
-	webtyp.com/auth v0.0.246
+	webtyp.com/auth v0.0.255
 	webtyp.com/crud v0.0.60
 	webtyp.com/css v0.4.46
 	webtyp.com/ddl v0.0.69
@@ -42,7 +42,7 @@ require (
 	webtyp.com/dbus v0.1.1 // indirect
 	webtyp.com/definitioncheck v0.0.20 // indirect
 	webtyp.com/document v0.0.6 // indirect
-	webtyp.com/env v0.1.12 // indirect
+	webtyp.com/env v0.1.13 // indirect
 	webtyp.com/escape v0.1.0 // indirect
 	webtyp.com/filepath v0.1.3 // indirect
 	webtyp.com/files v0.0.4 // indirect
