@@ -5,7 +5,7 @@ go 1.27.4
 require (
 	webtyp.com/auth v0.0.257
 	webtyp.com/crud v0.0.65
-	webtyp.com/css v0.4.51
+	webtyp.com/css v0.4.52
 	webtyp.com/ddl v0.0.69
 	webtyp.com/dom v0.13.47
 	webtyp.com/events v0.1.24
@@ -27,7 +27,7 @@ require (
 	webtyp.com/unixid v0.3.9
 	webtyp.com/view v0.6.145
 	webtyp.com/widget v0.6.61
-	webtyp.com/widgetstyle v0.0.13
+	webtyp.com/widgetstyle v0.0.17
 )
 
 require (
