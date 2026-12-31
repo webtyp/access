@@ -5,8 +5,8 @@ go 1.27.4
 replace webtyp.com/access => ../
 
 require (
-	webtyp.com/access v0.0.134
-	webtyp.com/auth v0.0.268
+	webtyp.com/access v0.0.135
+	webtyp.com/auth v0.0.269
 	webtyp.com/crud v0.1.5
 	webtyp.com/ddl v0.0.71
 	webtyp.com/events v0.1.25
@@ -16,7 +16,7 @@ require (
 	webtyp.com/rbac v0.0.104
 	webtyp.com/router v0.5.34
 	webtyp.com/storage v0.3.1
-	webtyp.com/view v0.7.7
+	webtyp.com/view v0.7.8
 )
 
 require (
@@ -32,7 +32,7 @@ require (
 	webtyp.com/dbus v0.1.1 // indirect
 	webtyp.com/definitioncheck v0.0.22 // indirect
 	webtyp.com/document v0.1.0 // indirect
-	webtyp.com/dom v0.13.50 // indirect
+	webtyp.com/dom v0.13.51 // indirect
 	webtyp.com/env v0.1.16 // indirect
 	webtyp.com/erd v0.0.102 // indirect
 	webtyp.com/escape v0.1.2 // indirect
@@ -43,9 +43,9 @@ require (
 	webtyp.com/fmt v1.0.6 // indirect
 	webtyp.com/form v0.4.117 // indirect
 	webtyp.com/gamepad v0.0.6 // indirect
-	webtyp.com/html v0.0.47 // indirect
-	webtyp.com/icons v0.0.74 // indirect
-	webtyp.com/image v0.1.46 // indirect
+	webtyp.com/html v0.0.48 // indirect
+	webtyp.com/icons v0.0.75 // indirect
+	webtyp.com/image v0.1.47 // indirect
 	webtyp.com/input v0.2.27 // indirect
 	webtyp.com/js v0.1.15 // indirect
 	webtyp.com/json v0.5.40 // indirect
@@ -54,13 +54,13 @@ require (
 	webtyp.com/lang v0.1.31 // indirect
 	webtyp.com/media v0.0.71 // indirect
 	webtyp.com/msgtype v0.1.2 // indirect
-	webtyp.com/palette v0.0.66 // indirect
+	webtyp.com/palette v0.0.68 // indirect
 	webtyp.com/preferences v0.0.49 // indirect
 	webtyp.com/print v0.0.6 // indirect
 	webtyp.com/pwa v0.3.6 // indirect
 	webtyp.com/rpc v0.2.77 // indirect
 	webtyp.com/securityevent v0.0.18 // indirect
-	webtyp.com/svg v0.3.59 // indirect
+	webtyp.com/svg v0.3.60 // indirect
 	webtyp.com/time v0.7.2 // indirect
 	webtyp.com/unixid v0.3.11 // indirect
 	webtyp.com/user v0.3.38 // indirect
