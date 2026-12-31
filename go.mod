@@ -36,20 +36,20 @@ require (
 	webtyp.com/buildassets v0.0.1 // indirect
 	webtyp.com/calendar v0.1.1 // indirect
 	webtyp.com/color v0.1.27 // indirect
-	webtyp.com/context v0.0.23 // indirect
+	webtyp.com/context v0.0.25 // indirect
 	webtyp.com/country v0.0.10 // indirect
 	webtyp.com/crypto v0.0.34 // indirect
 	webtyp.com/dbus v0.1.1 // indirect
 	webtyp.com/definitioncheck v0.0.22 // indirect
 	webtyp.com/document v0.0.6 // indirect
-	webtyp.com/env v0.1.14 // indirect
+	webtyp.com/env v0.1.15 // indirect
 	webtyp.com/escape v0.1.0 // indirect
 	webtyp.com/filepath v0.1.3 // indirect
 	webtyp.com/files v0.0.4 // indirect
 	webtyp.com/filetype v0.1.5 // indirect
 	webtyp.com/font v0.0.8 // indirect
 	webtyp.com/js v0.1.15 // indirect
-	webtyp.com/keyring v0.2.19 // indirect
+	webtyp.com/keyring v0.2.20 // indirect
 	webtyp.com/msgtype v0.1.2 // indirect
 	webtyp.com/securityevent v0.0.16 // indirect
 	webtyp.com/user v0.3.38 // indirect
