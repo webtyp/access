@@ -5,7 +5,7 @@ go 1.27.4
 replace webtyp.com/access => ../
 
 require (
-	webtyp.com/access v0.0.130
+	webtyp.com/access v0.0.131
 	webtyp.com/auth v0.0.257
 	webtyp.com/crud v0.1.1
 	webtyp.com/ddl v0.0.70
@@ -20,7 +20,7 @@ require (
 )
 
 require (
-	webtyp.com/await v0.1.3 // indirect
+	webtyp.com/await v0.1.4 // indirect
 	webtyp.com/backoff v0.2.7 // indirect
 	webtyp.com/base64 v0.0.6 // indirect
 	webtyp.com/calendar v0.1.1 // indirect
@@ -33,7 +33,7 @@ require (
 	webtyp.com/definitioncheck v0.0.22 // indirect
 	webtyp.com/document v0.0.7 // indirect
 	webtyp.com/dom v0.13.48 // indirect
-	webtyp.com/env v0.1.13 // indirect
+	webtyp.com/env v0.1.14 // indirect
 	webtyp.com/erd v0.0.101 // indirect
 	webtyp.com/escape v0.1.0 // indirect
 	webtyp.com/fetch v0.1.36 // indirect
@@ -50,7 +50,7 @@ require (
 	webtyp.com/js v0.1.15 // indirect
 	webtyp.com/json v0.5.40 // indirect
 	webtyp.com/jsvalue v0.1.29 // indirect
-	webtyp.com/keyring v0.2.17 // indirect
+	webtyp.com/keyring v0.2.19 // indirect
 	webtyp.com/lang v0.1.30 // indirect
 	webtyp.com/media v0.0.62 // indirect
 	webtyp.com/msgtype v0.1.2 // indirect
